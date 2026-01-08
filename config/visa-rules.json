@@ -1,0 +1,32 @@
+[
+  {
+    "destinationCountry": "USA",
+    "passportCountry": "INDIA",
+    "purpose": "TOURISM",
+    "maxStayDays": 90,
+    "visaRequired": true,
+    "visaType": "TOURIST",
+    "requiredDocuments": ["PASSPORT", "BANK_STATEMENT"],
+    "processingDays": 15
+  },
+  {
+    "destinationCountry": "UAE",
+    "passportCountry": "INDIA",
+    "purpose": "TOURISM",
+    "maxStayDays": 30,
+    "visaRequired": false,
+    "visaType": "NONE",
+    "requiredDocuments": ["PASSPORT"],
+    "processingDays": 2
+  },
+  {
+    "destinationCountry": "UAE",
+    "passportCountry": "INDIA",
+    "purpose": "TOURISM",
+    "maxStayDays": 30,
+    "visaRequired": false,
+    "visaType": "NONE",
+    "requiredDocuments": ["PASSPORT"],
+    "processingDays": 2
+  }
+]
